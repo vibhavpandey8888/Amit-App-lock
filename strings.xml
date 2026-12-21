@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">App Lock</string>
+    <string name="accessibility_service_desc">Locked apps (jaise WhatsApp aur Gallery) khulne par Samsung-style lock screen dikhane ke liye zaroori hai.</string>
+</resources>

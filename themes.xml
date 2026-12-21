@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SamsungStyleAppLock" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/oneui_blue</item>
+        <item name="android:statusBarColor">@color/oneui_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/oneui_bg</item>
+    </style>
+
+    <style name="Theme.SamsungStyleAppLock.LockScreen" parent="Theme.SamsungStyleAppLock">
+        <item name="android:windowIsTranslucent">false</item>
+    </style>
+
+    <style name="OneUiPinButton">
+        <item name="android:layout_width">72dp</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="android:layout_margin">10dp</item>
+        <item name="android:background">@drawable/bg_pin_button</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

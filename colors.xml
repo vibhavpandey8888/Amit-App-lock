@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="oneui_bg">#F2F2F7</color>
+    <color name="oneui_card">#FFFFFF</color>
+    <color name="oneui_blue">#0381FE</color>
+    <color name="oneui_blue_light">#E5F1FF</color>
+    <color name="text_primary">#111111</color>
+    <color name="text_secondary">#666B73</color>
+    <color name="error_red">#E53935</color>
+    <color name="pin_btn_bg">#E8ECF2</color>
+</resources>
